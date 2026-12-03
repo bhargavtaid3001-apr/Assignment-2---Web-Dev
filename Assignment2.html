@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Assignment2.css">
+    <title>Bhargav, Portfolio</title>
+</head>
+<body>
+    <header>
+        <h1>Bhargav Shekhar Taid</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    
+    <section id="About">
+        <h2>About Me</h2>
+        <img src="profilephoto.jpeg" alt="Profile picture" class="profile-img">
+        <p>Hello, My name is Bhargav, a student of KR Mangalam University and this is my portfolio website</p>
+    </section>
+    
+    <hr>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <table class="skills-table">
+            <thead>
+                <tr>
+                    <th>Skill</th>
+                    <th>Level</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML</td>
+                    <td>Beginner</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Beginner</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Learning</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project-card">
+            <h3>Project 1</h3>
+            <p>A simple HTML & CSS  Restaurant webpage.</p>
+        </div>
+        <div class="project-card">
+            <h3>Project 2</h3>
+            <p>Mini Calculator.</p>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="3" placeholder="Write your message" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn">Send</button>
+        </form>
+    </section>
+
+    <a href="#top" class="back-to-top">↑ Back to Top</a>
+    
+</body>
+</html>
